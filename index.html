@@ -7,17 +7,8 @@
   <meta name="claude:viewport-fit-sides" content="cover">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;800&display=swap">
   <link rel="stylesheet" href="style.css">
-  <!-- Import map so we can use bare 'three' specifiers -->
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
-      }
-    }
-  </script>
 </head>
 <body>
   <main class="wrap">
@@ -118,6 +109,14 @@
       <div id="hintToast" class="hint-toast" hidden>Not enough coins! You need 3 🪙</div>
     </section>
   </main>
+   <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
   <script type="module" src="script.js"></script>
 </body>
 </html>
